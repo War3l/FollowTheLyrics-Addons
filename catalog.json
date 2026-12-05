@@ -27,24 +27,69 @@
     {
       "id": "discord-presence",
       "name": "Discord Rich Presence",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "type": "ftl",
       "author": "ValleryJS",
       "description": "Shows \"Listening to FollowTheLyrics\" on your Discord profile with the album cover, the song, the artist, the album, a progress bar and a Linktree button. Made by ValleryJS, merged with the Discord status of FollowTheLyrics.",
-      "download_url": "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.1.4/discord-presence-1.1.4.zip",
-      "sha256": "a059137a6faf249f90c416bb93236666f7bfded001ec5e7184acb2002d6f3bcd",
+      "download_url": "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.1.5/discord-presence-1.1.5.zip",
+      "sha256": "6afc5889076f8022631137a34ad360c2537ca27e04e7a064f92636c4b48ffbb9",
       "homepage": "https://war3l.github.io/FollowTheLyrics-Addons/#discord-presence",
       "credits": "Original add-on by ValleryJS (FTL Cat's Edition): https://github.com/ValleryJS/FollowTheLyrics-CE. Merged with the Discord status of FollowTheLyrics by War3l.",
       "instructions": "Discord must be open on this PC. The cover comes from your music player, or from Deezer or iTunes when the player has none.",
-      "image": "https://war3l.github.io/FollowTheLyrics-Addons/img/discord-presence.png",
+      "image": "https://war3l.github.io/FollowTheLyrics-Addons/img/discord-presence.png?v=2",
       "images": [
-        "https://war3l.github.io/FollowTheLyrics-Addons/img/discord-presence.png"
+        "https://war3l.github.io/FollowTheLyrics-Addons/img/discord-presence.png?v=2"
       ],
       "tags": [
         "discord",
         "profile",
         "social",
         "status"
+      ]
+    },
+    {
+      "id": "equalizer",
+      "name": "Mixer",
+      "version": "1.0.0",
+      "type": "ftl",
+      "author": "War3l",
+      "description": "A mixing desk in its own tab: 10-band equalizer, bass and treble, presets and anti-clipping, for the sound of the whole PC. Uses Equalizer APO on Windows.",
+      "download_url": "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/equalizer-1.0.0/equalizer-1.0.0.zip",
+      "sha256": "7b2b09164cfe15877e0fc91f9b120dab13370104bdcc49bd9ba6e063670dd7aa",
+      "homepage": "https://war3l.github.io/FollowTheLyrics-Addons/#equalizer",
+      "instructions": "Windows only for now. Install Equalizer APO (free), tick your headset or speakers in its Device Selector and restart the PC. The Mixer tab then changes the sound live, and the sound goes back to normal when FollowTheLyrics is closed.",
+      "credits": "Sound processing by Equalizer APO: https://sourceforge.net/projects/equalizerapo/",
+      "tags": [
+        "equalizer",
+        "audio",
+        "bass",
+        "mixer"
+      ],
+      "image": "https://war3l.github.io/FollowTheLyrics-Addons/img/equalizer.png",
+      "images": [
+        "https://war3l.github.io/FollowTheLyrics-Addons/img/equalizer.png"
+      ]
+    },
+    {
+      "id": "media-controls",
+      "name": "Remote",
+      "version": "1.0.0",
+      "type": "ftl",
+      "author": "War3l",
+      "description": "Play, pause, skip, jump 10 seconds and change the volume of your music from the Home page of FollowTheLyrics.",
+      "download_url": "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/media-controls-1.0.0/media-controls-1.0.0.zip",
+      "sha256": "0bc4ef1f621f781e80ae09a74d48403fb6ec82f5b36d9782df790ba3d5d7ccba",
+      "homepage": "https://war3l.github.io/FollowTheLyrics-Addons/#media-controls",
+      "instructions": "The buttons show up on the Home page. Some players don't allow jumping 10 seconds (the Spotify app on Windows): the button is then greyed out. The volume is the player's own, like in the Windows volume mixer.",
+      "tags": [
+        "controls",
+        "player",
+        "volume",
+        "music"
+      ],
+      "image": "https://war3l.github.io/FollowTheLyrics-Addons/img/media-controls.png",
+      "images": [
+        "https://war3l.github.io/FollowTheLyrics-Addons/img/media-controls.png"
       ]
     }
   ]
