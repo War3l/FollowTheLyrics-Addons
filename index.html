@@ -105,7 +105,7 @@ dialog {
   box-shadow: 0 0 60px rgba(255, 255, 255, .08);
 }
 dialog::backdrop { background: rgba(0, 0, 0, .75); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
-dialog img.hero { width: 100%; display: block; }
+dialog img.pic { width: 100%; display: block; }
 .dbody { padding: 24px; display: flex; flex-direction: column; gap: 12px; }
 .dbody p { margin: 0; white-space: pre-line; }
 .close { position: sticky; top: 0; float: right; margin: 12px; background: rgba(0, 0, 0, .6); }
@@ -250,11 +250,11 @@ function open(a) {
   x.addEventListener("click", () => d.close());
   d.append(x);
   const gallery = pics(a);
-  if (gallery.length) { const i = el("img", "hero"); i.src = gallery[0]; i.alt = ""; d.append(i); }
+  if (gallery.length) { const i = el("img", "pic"); i.src = gallery[0]; i.alt = ""; d.append(i); }
   const b = el("div", "dbody");
   b.append(el("h2", "name", `${a.name}  ·  v${a.version}`), byLine(a), el("p", null, a.description || ""));
   if (a.credits) b.append(el("p", "desc", "Credits: " + a.credits));
-  for (const u of gallery.slice(1)) { const i = el("img", "hero"); i.src = u; i.alt = ""; i.style.borderRadius = "4px"; b.append(i); }
+  for (const u of gallery.slice(1)) { const i = el("img", "pic"); i.src = u; i.alt = ""; i.style.borderRadius = "4px"; b.append(i); }
   if (a.instructions) b.append(el("p", "desc", a.instructions));
   if (!isVerified(a)) b.append(el("p", "badge no", "This author isn't verified yet. Only install it if you trust them."));
   const act = el("div", "actions");
