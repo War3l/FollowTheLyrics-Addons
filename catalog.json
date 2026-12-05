@@ -27,15 +27,15 @@
     {
       "id": "discord-presence",
       "name": "Discord Rich Presence",
-      "version": "1.0.0",
+      "version": "1.1.4",
       "type": "ftl",
       "author": "ValleryJS",
-      "description": "Shows the song you're listening to on your Discord profile, with a progress bar. Made by ValleryJS for FTL Cat's Edition, ported as an add-on.",
-      "download_url": "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip",
-      "sha256": "eb9d41e313e3ac2c887a7e342d6525d4cf12c0915072bf9ea7783fcde56e7cf7",
+      "description": "Shows \"Listening to FollowTheLyrics\" on your Discord profile with the album cover, the song, the artist, the album, a progress bar and a Linktree button. Made by ValleryJS, merged with the Discord status of FollowTheLyrics.",
+      "download_url": "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.1.4/discord-presence-1.1.4.zip",
+      "sha256": "a059137a6faf249f90c416bb93236666f7bfded001ec5e7184acb2002d6f3bcd",
       "homepage": "https://war3l.github.io/FollowTheLyrics-Addons/#discord-presence",
-      "credits": "Code by ValleryJS (FTL Cat's Edition): https://github.com/ValleryJS/FollowTheLyrics-CE",
-      "instructions": "Discord must be open on this PC.",
+      "credits": "Original add-on by ValleryJS (FTL Cat's Edition): https://github.com/ValleryJS/FollowTheLyrics-CE. Merged with the Discord status of FollowTheLyrics by War3l.",
+      "instructions": "Discord must be open on this PC. The cover comes from your music player, or from Deezer or iTunes when the player has none.",
       "image": "https://war3l.github.io/FollowTheLyrics-Addons/img/discord-presence.png",
       "images": [
         "https://war3l.github.io/FollowTheLyrics-Addons/img/discord-presence.png"
