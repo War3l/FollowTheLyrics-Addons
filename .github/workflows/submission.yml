@@ -1,0 +1,67 @@
+name: Add-on submission
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: submission-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  submit:
+    if: contains(github.event.issue.labels.*.name, 'addon-submission')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      AUTHOR: ${{ github.event.issue.user.login }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read the form
+        id: form
+        run: |
+          gh issue view "$ISSUE" --json body > issue.json
+          if python tools/catalog.py submit --issue issue.json --author "$AUTHOR" > result.json 2> problem.txt; then
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+            echo "id=$(python -c 'import json;print(json.load(open("result.json"))["id"])')" >> "$GITHUB_OUTPUT"
+            echo "version=$(python -c 'import json;print(json.load(open("result.json"))["version"])')" >> "$GITHUB_OUTPUT"
+            echo "verified=$(python -c 'import json;print(int(json.load(open("result.json"))["verified"]))')" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Report a problem
+        if: steps.form.outputs.ok == '0'
+        run: |
+          { echo "The bot could not accept this submission:"; echo; cat problem.txt; echo; echo "Edit the issue to fix it, the bot will try again."; } > comment.md
+          gh issue comment "$ISSUE" --body-file comment.md
+          exit 1
+      - name: Open the pull request
+        if: steps.form.outputs.ok == '1'
+        run: |
+          BRANCH="submission/${{ steps.form.outputs.id }}-${{ steps.form.outputs.version }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add catalog.json
+          git commit -m "${{ steps.form.outputs.id }} ${{ steps.form.outputs.version }} by @$AUTHOR (#$ISSUE)"
+          git push -f origin "$BRANCH"
+          URL=$(gh pr list --head "$BRANCH" --json url --jq '.[0].url')
+          if [ -z "$URL" ]; then
+            URL=$(gh pr create --head "$BRANCH" --title "Add-on: ${{ steps.form.outputs.id }} ${{ steps.form.outputs.version }}" --body "Submitted by @$AUTHOR in #$ISSUE.")
+          fi
+          if [ "${{ steps.form.outputs.verified }}" = "1" ]; then
+            gh pr merge "$URL" --squash --delete-branch
+            gh issue comment "$ISSUE" --body "Published! You're a verified author, so it's live in the app now."
+            gh issue close "$ISSUE"
+          else
+            gh issue comment "$ISSUE" --body "Thanks! Your add-on is waiting for a review: $URL"
+          fi

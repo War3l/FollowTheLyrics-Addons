@@ -1,0 +1,29 @@
+name: Check catalogue
+
+on:
+  pull_request:
+    paths:
+      - catalog.json
+      - verified.json
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Base catalogue
+        run: |
+          git show "origin/${{ github.base_ref }}:catalog.json" > base.json || echo '{"addons": []}' > base.json
+          if git diff --quiet "origin/${{ github.base_ref }}" -- verified.json; then echo "VERIFIED_FLAG=" >> "$GITHUB_ENV"; else echo "VERIFIED_FLAG=--verified-changed" >> "$GITHUB_ENV"; fi
+      - name: Check
+        env:
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: python tools/catalog.py check --base base.json --author "$AUTHOR" $VERIFIED_FLAG

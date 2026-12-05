@@ -1,0 +1,31 @@
+{
+  "addons": [
+    {
+      "id": "cyberpunk-2077",
+      "name": "Cyberpunk 2077",
+      "version": "1.0.0",
+      "type": "game",
+      "author": "War3l",
+      "description": "Shows the lyrics of the song you're playing inside Cyberpunk 2077: 3D letters around V, tags on walls and on the ground, or a message written in smoke in the sky. Adds a Cyberpunk 2077 tab to the app, and the app installs the mod into the game by itself.",
+      "download_url": "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip",
+      "sha256": "2ddd621bd0dda6a9c141e7e8512aa6309322c1b1fcbf1d63ae70a263031d54f3",
+      "integration": "cyberpunk-2077",
+      "homepage": "https://war3l.github.io/FollowTheLyrics-Addons/#cyberpunk-2077",
+      "image": "https://war3l.github.io/FollowTheLyrics-Addons/img/cyberpunk-2077.png",
+      "instructions": "Needs Cyber Engine Tweaks, RED4ext and Codeware. After installing, restart the app, open the Cyberpunk 2077 tab and launch the game: the app installs the mod by itself."
+    },
+    {
+      "id": "discord-presence",
+      "name": "Discord Rich Presence",
+      "version": "1.0.0",
+      "type": "ftl",
+      "author": "ValleryJS",
+      "description": "Shows the song you're listening to on your Discord profile, with a progress bar. Made by ValleryJS for FTL Cat's Edition, ported as an add-on.",
+      "download_url": "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip",
+      "sha256": "eb9d41e313e3ac2c887a7e342d6525d4cf12c0915072bf9ea7783fcde56e7cf7",
+      "homepage": "https://github.com/ValleryJS/FollowTheLyrics-CE",
+      "credits": "Code by ValleryJS (FTL Cat's Edition)",
+      "instructions": "Discord must be open on this PC."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+name: Submit an add-on
+description: Publish a new add-on, or a new version of yours, in the FollowTheLyrics app.
+title: "Add-on: "
+labels: ["addon-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for making an add-on! Read the [creator guide](https://github.com/War3l/FollowTheLyrics-Addons/blob/main/how-to.md) first.
+        Your GitHub account is used as the author of the add-on. A bot checks your ZIP and opens a pull request.
+        Add-ons from verified authors go live automatically. The others are reviewed first.
+  - type: input
+    id: id
+    attributes:
+      label: Add-on ID
+      description: Lowercase letters, numbers, - and _. Must match the id in your manifest.json.
+      placeholder: my-cool-addon
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: My Cool Add-on
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Numbers only, like 1.0.0. Must match your manifest.json.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - ftl (Python add-on that runs inside FollowTheLyrics)
+        - external (files the user installs somewhere else, like a game mod)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What it does. The first line is shown in the list.
+    validations:
+      required: true
+  - type: input
+    id: download_url
+    attributes:
+      label: ZIP download link
+      description: An https link to your ZIP, for example a file in a GitHub release of your own repository.
+      placeholder: https://github.com/you/your-addon/releases/download/v1.0.0/my-cool-addon-1.0.0.zip
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: Page or source code (optional)
+      placeholder: https://github.com/you/your-addon
+  - type: input
+    id: image
+    attributes:
+      label: Image link (optional)
+      description: An https link to a PNG or JPG shown on the add-on page.
+  - type: textarea
+    id: instructions
+    attributes:
+      label: Install notes (optional)
+      description: What the user needs to know or install.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: My add-on does not collect personal data, does not hide what it does and only uses the network for its feature.
+          required: true
+        - label: I wrote this add-on, or I have permission from its author and I credit them in the description.
+          required: true
