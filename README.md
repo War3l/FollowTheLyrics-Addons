@@ -18,7 +18,7 @@ To publish a new version, fill in the form again with the same ID and a higher v
 
 ## Verified authors
 
-Verified authors are people whose add-ons are trusted. They get a ✔ badge in the app and on the website, and their submissions go live without waiting for a review. The list is in [verified.json](verified.json) and only the owner can change it.
+Verified authors are people whose add-ons are trusted. They get a green ★ Verified user badge in the app and on the website, and their submissions go live without waiting for a review. The list is in [verified.json](verified.json) and only the owner can change it.
 
 | Author | |
 | --- | --- |

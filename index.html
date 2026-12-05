@@ -138,7 +138,7 @@ footer { color: var(--dim); font-size: 14px; padding: 24px 16px 48px; border-top
   </div>
 </main>
 <dialog id="dlg"></dialog>
-<footer><div class="wrap">FollowTheLyrics is free and its code is public. Add-ons are made by their authors. ✔ marks authors the FollowTheLyrics team trusts.</div></footer>
+<footer><div class="wrap">FollowTheLyrics is free and its code is public. Add-ons are made by their authors. ★ Verified user marks authors the FollowTheLyrics team trusts.</div></footer>
 <script>
 const KIND = { game: "Game", ftl: "Feature", external: "Download" };
 const GAMES = { "cyberpunk-2077": "Cyberpunk 2077" };
@@ -150,6 +150,7 @@ const el = (tag, cls, text) => {
   if (text != null) e.textContent = text;
   return e;
 };
+const pics = (a) => (Array.isArray(a.images) && a.images.length ? a.images : [a.image]).map((u) => safe(u)).filter(Boolean);
 const safe = (u) => /^https:\/\//.test(u || "") ? u : "";
 const isVerified = (a) => verified.has((a.author || "").toLowerCase());
 
@@ -167,7 +168,7 @@ function byLine(a) {
     link.addEventListener("click", (e) => e.stopPropagation());
     by.append(link);
   }
-  by.append(isVerified(a) ? el("span", "badge ok", "✔ Verified") : el("span", "badge no", "Not verified"));
+  by.append(isVerified(a) ? el("span", "badge ok", "★ Verified user") : el("span", "badge no", "Not verified"));
   return by;
 }
 
@@ -194,10 +195,12 @@ function open(a) {
   const x = el("button", "btn close", "Close");
   x.addEventListener("click", () => d.close());
   d.append(x);
-  if (safe(a.image)) { const i = el("img", "hero"); i.src = safe(a.image); i.alt = ""; d.append(i); }
+  const gallery = pics(a);
+  if (gallery.length) { const i = el("img", "hero"); i.src = gallery[0]; i.alt = ""; d.append(i); }
   const b = el("div", "dbody");
   b.append(el("h2", "name", `${a.name}  ·  v${a.version}`), byLine(a), el("p", null, a.description || ""));
   if (a.credits) b.append(el("p", "desc", "Credits: " + a.credits));
+  for (const u of gallery.slice(1)) { const i = el("img", "hero"); i.src = u; i.alt = ""; i.style.borderRadius = "4px"; b.append(i); }
   if (a.instructions) b.append(el("p", "desc", a.instructions));
   if (!isVerified(a)) b.append(el("p", "badge no", "This author isn't verified yet. Only install it if you trust them."));
   const act = el("div", "actions");
