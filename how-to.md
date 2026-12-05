@@ -77,6 +77,8 @@ The app is a packaged program, so your add-on can use Python's standard library 
 
 The bot downloads your ZIP, checks it, saves its SHA-256 hash in the catalogue and opens a pull request. If your ZIP changes after that, the app refuses it, so publish a new version instead.
 
+Add a few tags in the form, like `discord, profile` or `game, cyberpunk-2077`. People search and filter add-ons with them, in the app and on the website. Download counts come from your GitHub release, so host the ZIP in a release to show them.
+
 ## Test it before publishing
 
 In the app, **Add-ons → Install a ZIP** installs your ZIP directly. The log of the app (in its data folder, `logs`) shows what `api.log` writes.

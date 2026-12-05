@@ -1,9 +1,11 @@
 import argparse
+import os
 import hashlib
 import io
 import json
 import re
 import sys
+import urllib.parse
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -12,9 +14,13 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "catalog.json"
 VERIFIED = ROOT / "verified.json"
+DOWNLOADS = ROOT / "downloads.json"
 OWNER = "war3l"
 ID_RE = r"[a-z0-9][a-z0-9_-]{1,63}"
 LOGIN_RE = r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})"
+TAG_RE = r"[a-z0-9][a-z0-9-]{0,23}"
+MAX_TAGS = 8
+RELEASE_RE = r"https://github\.com/([^/]+)/([^/]+)/releases/download/([^/]+)/([^/]+)"
 KINDS = ("ftl", "game", "external")
 INTEGRATIONS = ("cyberpunk-2077",)
 MAX_ZIP = 80 * 1024 * 1024
@@ -28,6 +34,7 @@ FIELDS = {
     "Page or source code (optional)": "homepage",
     "Image link (optional)": "image",
     "Install notes (optional)": "instructions",
+    "Tags (optional)": "tags",
 }
 
 
@@ -114,6 +121,12 @@ def check_entry(entry, download=True):
     https(entry.get("download_url", ""), "download_url", required=True)
     https(entry.get("homepage", ""), "homepage")
     https(entry.get("image", ""), "image")
+    tags = entry.get("tags", [])
+    if not isinstance(tags, list) or len(tags) > MAX_TAGS:
+        raise Problem(f"{ident}: tags must be a list of up to {MAX_TAGS} tags")
+    for tag in tags:
+        if not isinstance(tag, str) or not re.fullmatch(TAG_RE, tag):
+            raise Problem(f"{ident}: bad tag {tag!r} (lowercase letters, numbers and -)")
     if not re.fullmatch(r"[0-9a-f]{64}", entry["sha256"]):
         raise Problem(f"{ident}: sha256 must be 64 lowercase hex characters")
     if download:
@@ -168,6 +181,13 @@ def parse_issue(body):
             value = value.strip()
             out[key] = "" if value == "_No response_" else value
     out["type"] = out.get("type", "").split(" ", 1)[0]
+    tags = []
+    for raw in re.split(r"[\s,]+", out.pop("tags", "") or ""):
+        tag = raw.strip().lstrip("#").lower()
+        if tag and tag not in tags:
+            tags.append(tag)
+    if tags:
+        out["tags"] = tags
     return out
 
 
@@ -204,6 +224,53 @@ def submit(issue_path, author):
     }))
 
 
+def release_count(url, token):
+    m = re.fullmatch(RELEASE_RE, url or "")
+    if not m:
+        return None
+    owner, repo, tag, name = m.groups()
+    headers = {
+        "User-Agent": "FollowTheLyrics-Addons-Stats",
+        "Accept": "application/vnd.github+json",
+    }
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(
+        f"https://api.github.com/repos/{owner}/{repo}/releases/tags/{tag}",
+        headers=headers,
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as reply:
+            release = json.loads(reply.read())
+    except (OSError, ValueError):
+        return None
+    for asset in release.get("assets", []):
+        if asset.get("name") == urllib.parse.unquote(name):
+            return int(asset.get("download_count", 0))
+    return None
+
+
+def stats(token):
+    catalog = load(CATALOG)
+    old = load(DOWNLOADS)
+    assets = old.get("assets") if isinstance(old.get("assets"), dict) else {}
+    for entry in catalog.get("addons", []):
+        url = entry.get("download_url", "")
+        n = release_count(url, token)
+        if n is None:
+            continue
+        before = assets.get(url, {}).get("count", 0)
+        assets[url] = {"id": entry.get("id"), "count": max(n, before)}
+    totals = {}
+    for item in assets.values():
+        ident = item.get("id")
+        if ident:
+            totals[ident] = totals.get(ident, 0) + int(item.get("count", 0))
+    data = {"downloads": dict(sorted(totals.items())), "assets": dict(sorted(assets.items()))}
+    DOWNLOADS.write_text(json.dumps(data, indent=2) + chr(10), "utf-8")
+    print(json.dumps(data["downloads"]))
+
+
 def main():
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -214,7 +281,11 @@ def main():
     s = sub.add_parser("submit")
     s.add_argument("--issue", required=True)
     s.add_argument("--author", required=True)
+    sub.add_parser("stats")
     args = parser.parse_args()
+    if args.cmd == "stats":
+        stats(os.environ.get("GITHUB_TOKEN", ""))
+        return 0
     try:
         if args.cmd == "check":
             check(args.base, args.author, args.verified_changed)

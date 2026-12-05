@@ -63,6 +63,15 @@ input[type=search] {
 }
 input[type=search]:focus { outline: none; border-color: var(--edge-hi); }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.filters { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; width: 100%; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.tag {
+  padding: 3px 10px; border-radius: 999px; border: 1px solid var(--edge);
+  background: var(--glass); color: #c9c9ce; font: 600 12px var(--font); cursor: pointer;
+}
+.tag:hover { color: #fff; border-color: var(--edge-hi); }
+.eyebrow { color: var(--dim); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.big { font: 700 30px/1.1 var(--font); letter-spacing: -.03em; margin: 0; }
 .chip {
   padding: 8px 14px; border-radius: 999px; border: 1px solid var(--edge);
   background: transparent; color: var(--dim); font: 600 14px var(--font); cursor: pointer;
@@ -108,7 +117,7 @@ dialog::backdrop { background: rgba(0, 0, 0, .75); -webkit-backdrop-filter: blur
 dialog img.pic { width: 100%; display: block; }
 .dbody { padding: 24px; display: flex; flex-direction: column; gap: 12px; }
 .dbody p { margin: 0; white-space: pre-line; }
-.close { position: sticky; top: 0; float: right; margin: 12px; background: rgba(0, 0, 0, .6); }
+.close { position: sticky; top: 14px; float: right; margin: 14px 14px -52px 0; width: 38px; height: 38px; padding: 0; justify-content: center; font-size: 15px; background: rgba(0, 0, 0, .65); z-index: 3; }
 footer { color: var(--faint); font-size: 14px; padding: 24px 16px 48px; border-top: 1px solid var(--edge); }
 html { scroll-behavior: smooth; scroll-padding-top: 96px; overflow-x: hidden; }
 .glass {
@@ -179,12 +188,18 @@ html { scroll-behavior: smooth; scroll-padding-top: 96px; overflow-x: hidden; }
 <main id="addons">
   <div class="wrap">
     <div class="tools reveal">
-      <input type="search" id="q" placeholder="Search add-ons" aria-label="Search add-ons">
-      <div class="chips" id="chips">
-        <button class="chip on" data-f="all">All</button>
-        <button class="chip" data-f="game">Games</button>
-        <button class="chip" data-f="ftl">Features</button>
-        <button class="chip" data-f="verified">Verified</button>
+      <input type="search" id="q" placeholder="Search add-ons, authors or #tags" aria-label="Search add-ons">
+      <div class="filters">
+        <div class="chips" id="chips">
+          <button class="chip on" data-f="all">All</button>
+          <button class="chip" data-f="game">Games</button>
+          <button class="chip" data-f="ftl">Features</button>
+          <button class="chip" data-f="verified">Verified</button>
+        </div>
+        <div class="chips" id="sort">
+          <button class="chip on" data-s="popular">Most downloaded</button>
+          <button class="chip" data-s="name">A → Z</button>
+        </div>
       </div>
     </div>
     <div class="grid" id="grid"></div>
@@ -196,7 +211,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 96px; overflow-x: hidden; }
 <script>
 const KIND = { game: "Game", ftl: "Feature", external: "Download" };
 const GAMES = { "cyberpunk-2077": "Cyberpunk 2077" };
-let addons = [], verified = new Set(["war3l"]), filter = "all";
+let addons = [], verified = new Set(["war3l"]), filter = "all", order = "popular", downloads = {};
 
 const el = (tag, cls, text) => {
   const e = document.createElement(tag);
@@ -207,6 +222,30 @@ const el = (tag, cls, text) => {
 const pics = (a) => (Array.isArray(a.images) && a.images.length ? a.images : [a.image]).map((u) => safe(u)).filter(Boolean);
 const safe = (u) => /^https:\/\//.test(u || "") ? u : "";
 const isVerified = (a) => verified.has((a.author || "").toLowerCase());
+const tagsOf = (a) => (Array.isArray(a.tags) ? a.tags : []).filter((t) => typeof t === "string" && /^[a-z0-9][a-z0-9-]{0,23}$/.test(t));
+const count = (a) => Number.isInteger(downloads[a.id]) ? downloads[a.id] : 0;
+const fmt = (n) => n < 1000 ? String(n) : n < 1e6 ? (n / 1000).toFixed(1).replace(/\.0$/, "") + "k" : (n / 1e6).toFixed(1).replace(/\.0$/, "") + "M";
+const kindOf = (a) => a.integration ? GAMES[a.integration] || KIND.game : KIND[a.type] || "";
+const meta = (a) => `v${a.version}  ·  ${fmt(count(a))} download${count(a) === 1 ? "" : "s"}`;
+
+function tagRow(a, limit) {
+  const row = el("div", "tags");
+  for (const t of tagsOf(a).slice(0, limit)) {
+    const b = el("button", "tag", "#" + t);
+    b.type = "button";
+    b.addEventListener("click", (e) => { e.stopPropagation(); searchTag(t); });
+    row.append(b);
+  }
+  return row;
+}
+
+function searchTag(t) {
+  const d = document.getElementById("dlg");
+  if (d.open) d.close();
+  document.getElementById("q").value = "#" + t;
+  setFilter("all");
+  document.getElementById("addons").scrollIntoView({ behavior: calm ? "auto" : "smooth" });
+}
 
 function byLine(a) {
   const by = el("div", "by");
@@ -232,11 +271,12 @@ function card(a) {
   const t = el("div", "thumb");
   if (safe(a.image)) t.style.backgroundImage = `url("${safe(a.image)}")`;
   else { t.classList.add("none"); t.textContent = a.name; }
-  t.append(el("span", "kind", a.integration ? GAMES[a.integration] || KIND.game : KIND[a.type] || ""));
+  t.append(el("span", "kind", kindOf(a)));
   const b = el("div", "body");
   const head = el("div");
-  head.append(el("h2", "name", a.name), el("div", "ver", "v" + a.version));
+  head.append(el("h2", "name", a.name), el("div", "ver", meta(a)));
   b.append(head, byLine(a), el("p", "desc", (a.description || "").split("\n")[0]));
+  if (tagsOf(a).length) b.append(tagRow(a, 4));
   c.append(t, b);
   c.addEventListener("click", () => open(a));
   c.addEventListener("keydown", (e) => { if (e.key === "Enter") open(a); });
@@ -246,35 +286,43 @@ function card(a) {
 function open(a) {
   const d = document.getElementById("dlg");
   d.replaceChildren();
-  const x = el("button", "btn close", "Close");
+  const x = el("button", "btn close", "✕");
+  x.setAttribute("aria-label", "Close");
   x.addEventListener("click", () => d.close());
   d.append(x);
   const gallery = pics(a);
   if (gallery.length) { const i = el("img", "pic"); i.src = gallery[0]; i.alt = ""; d.append(i); }
   const b = el("div", "dbody");
-  b.append(el("h2", "name", `${a.name}  ·  v${a.version}`), byLine(a), el("p", null, a.description || ""));
-  if (a.credits) b.append(el("p", "desc", "Credits: " + a.credits));
-  for (const u of gallery.slice(1)) { const i = el("img", "pic"); i.src = u; i.alt = ""; i.style.borderRadius = "4px"; b.append(i); }
-  if (a.instructions) b.append(el("p", "desc", a.instructions));
-  if (!isVerified(a)) b.append(el("p", "badge no", "This author isn't verified yet. Only install it if you trust them."));
+  b.append(el("div", "eyebrow", kindOf(a)), el("h2", "big", a.name), el("div", "ver", meta(a)), byLine(a));
+  if (tagsOf(a).length) b.append(tagRow(a, 8));
   const act = el("div", "actions");
   const get = el("a", "btn main", "Install from the app");
   get.href = "https://github.com/War3l/FollowTheLyrics/releases/latest";
   act.append(get);
   if (safe(a.homepage)) { const p = el("a", "btn", "Add-on page"); p.href = safe(a.homepage); p.target = "_blank"; p.rel = "noopener"; act.append(p); }
   if (safe(a.download_url)) { const z = el("a", "btn", "ZIP"); z.href = safe(a.download_url); act.append(z); }
-  b.append(act);
+  b.append(act, el("p", null, a.description || ""));
+  for (const u of gallery.slice(1)) { const i = el("img", "pic"); i.src = u; i.alt = ""; i.style.borderRadius = "14px"; b.append(i); }
+  if (a.instructions) b.append(el("p", "desc", a.instructions));
+  if (a.credits) b.append(el("p", "desc", "Credits: " + a.credits));
+  if (!isVerified(a)) b.append(el("p", "badge no", "This author isn't verified yet. Only install it if you trust them."));
   d.append(b);
   d.showModal();
   history.replaceState(null, "", "#" + a.id);
 }
 
 function render() {
-  const q = document.getElementById("q").value.trim().toLowerCase();
+  const words = document.getElementById("q").value.toLowerCase().split(/\s+/).filter(Boolean);
+  const fits = (a) => {
+    const hay = [a.name, a.description, a.author, GAMES[a.integration] || "", tagsOf(a).join(" ")].join(" ").toLowerCase();
+    return words.every((w) => w.startsWith("#") ? tagsOf(a).some((t) => t.startsWith(w.slice(1))) : hay.includes(w));
+  };
   const list = addons
     .filter((a) => filter === "all" || (filter === "verified" ? isVerified(a) : (filter === "game" ? a.type === "game" : a.type !== "game")))
-    .filter((a) => !q || [a.name, a.description, a.author].join(" ").toLowerCase().includes(q))
-    .sort((a, b) => (isVerified(b) - isVerified(a)) || a.name.localeCompare(b.name));
+    .filter(fits)
+    .sort((a, b) => order === "name"
+      ? a.name.localeCompare(b.name)
+      : (count(b) - count(a)) || (isVerified(b) - isVerified(a)) || a.name.localeCompare(b.name));
   document.getElementById("grid").replaceChildren(...list.map(card));
   watch();
   document.getElementById("empty").hidden = list.length > 0;
@@ -300,11 +348,20 @@ for (const a of document.querySelectorAll(".nav a.l")) {
 }
 hl.parentNode.addEventListener("mouseleave", () => { hl.style.opacity = 0; });
 document.getElementById("q").addEventListener("input", render);
+function setFilter(f) {
+  filter = f;
+  for (const c of document.querySelectorAll("#chips .chip")) c.classList.toggle("on", c.dataset.f === f);
+  render();
+}
 document.getElementById("chips").addEventListener("click", (e) => {
   const f = e.target.dataset && e.target.dataset.f;
-  if (!f) return;
-  filter = f;
-  for (const c of document.querySelectorAll(".chip")) c.classList.toggle("on", c.dataset.f === f);
+  if (f) setFilter(f);
+});
+document.getElementById("sort").addEventListener("click", (e) => {
+  const s = e.target.dataset && e.target.dataset.s;
+  if (!s) return;
+  order = s;
+  for (const c of document.querySelectorAll("#sort .chip")) c.classList.toggle("on", c.dataset.s === s);
   render();
 });
 document.getElementById("dlg").addEventListener("close", () => history.replaceState(null, "", location.pathname));
@@ -312,7 +369,9 @@ document.getElementById("dlg").addEventListener("close", () => history.replaceSt
 Promise.all([
   fetch("catalog.json").then((r) => r.json()).catch(() => ({ addons: [] })),
   fetch("verified.json").then((r) => r.json()).catch(() => ({ users: [] })),
-]).then(([cat, ver]) => {
+  fetch("downloads.json").then((r) => r.json()).catch(() => ({ downloads: {} })),
+]).then(([cat, ver, dl]) => {
+  downloads = dl && typeof dl.downloads === "object" && dl.downloads ? dl.downloads : {};
   addons = Array.isArray(cat.addons) ? cat.addons : [];
   for (const u of ver.users || []) verified.add(String(u).toLowerCase());
   render();

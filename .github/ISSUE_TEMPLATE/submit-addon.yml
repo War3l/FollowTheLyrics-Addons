@@ -66,6 +66,12 @@ body:
     attributes:
       label: Image link (optional)
       description: An https link to a PNG or JPG shown on the add-on page.
+  - type: input
+    id: tags
+    attributes:
+      label: Tags (optional)
+      description: Up to 8 words people can search and filter with, separated by commas. Lowercase letters, numbers and -.
+      placeholder: discord, profile, social
   - type: textarea
     id: instructions
     attributes:
