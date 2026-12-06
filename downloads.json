@@ -1,7 +1,7 @@
 {
   "downloads": {
     "cyberpunk-2077": 5,
-    "discord-presence": 6,
+    "discord-presence": 7,
     "equalizer": 3,
     "media-controls": 4
   },
@@ -20,7 +20,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.1.5/discord-presence-1.1.5.zip": {
       "id": "discord-presence",
-      "count": 4
+      "count": 5
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/equalizer-1.0.0/equalizer-1.0.0.zip": {
       "id": "equalizer",
