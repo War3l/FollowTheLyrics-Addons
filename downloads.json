@@ -1,9 +1,9 @@
 {
   "downloads": {
     "cyberpunk-2077": 5,
-    "discord-presence": 5,
-    "equalizer": 2,
-    "media-controls": 3
+    "discord-presence": 6,
+    "equalizer": 3,
+    "media-controls": 4
   },
   "assets": {
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
@@ -20,15 +20,15 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.1.5/discord-presence-1.1.5.zip": {
       "id": "discord-presence",
-      "count": 3
+      "count": 4
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/equalizer-1.0.0/equalizer-1.0.0.zip": {
       "id": "equalizer",
-      "count": 2
+      "count": 3
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/media-controls-1.0.0/media-controls-1.0.0.zip": {
       "id": "media-controls",
-      "count": 3
+      "count": 4
     }
   }
 }
