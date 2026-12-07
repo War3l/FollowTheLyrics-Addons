@@ -1,11 +1,21 @@
 {
   "downloads": {
+    "cats-edition": 3,
     "cyberpunk-2077": 5,
-    "discord-presence": 7,
+    "discord-presence": 8,
     "equalizer": 3,
-    "media-controls": 4
+    "media-controls": 4,
+    "multi-monitor": 4
   },
   "assets": {
+    "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/Multi-Monitor-1.1.1/multi-monitor-1.1.1.zip": {
+      "id": "multi-monitor",
+      "count": 4
+    },
+    "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/cats-edition-1.6.0/cats-edition-1.6.0.zip": {
+      "id": "cats-edition",
+      "count": 3
+    },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
       "count": 5
@@ -20,7 +30,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.1.5/discord-presence-1.1.5.zip": {
       "id": "discord-presence",
-      "count": 5
+      "count": 6
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/equalizer-1.0.0/equalizer-1.0.0.zip": {
       "id": "equalizer",
