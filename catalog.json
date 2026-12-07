@@ -110,6 +110,28 @@
       ],
       "author": "ValleryJS",
       "sha256": "3a81f7e7c82244eb354333b820bf7e2cae47c5477d4f34ca9ee150e4b2467f55"
+    },
+    {
+      "id": "cats-edition",
+      "name": "Cat's Edition Theme",
+      "version": "1.6.0",
+      "type": "ftl",
+      "description": "Give FollowTheLyrics a customizable Midnight Violet theme with an optional sidebar and redesigned interface.\n\nCat's Edition changes the appearance of FollowTheLyrics with a dark purple colour scheme, custom navigation, updated Now Playing and Live Lyrics sections, and matching UI elements.\n\nYou can choose exactly which parts of the theme to use. The sidebar, header, colours, typography, backgrounds, buttons and individual panels can all be enabled or disabled separately.\n\nYour preferences are saved, and you can keep the original interface elements wherever you prefer.",
+      "download_url": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/cats-edition-1.6.0/cats-edition-1.6.0.zip",
+      "image": "https://raw.githubusercontent.com/ValleryJS/FollowTheLyrics-Addons/refs/heads/main/addons/cats-edition/thumbnail.png",
+      "instructions": "Requires a FollowTheLyrics version with support for the extended theme API (`theme_sections` and `theme_qss_parts`).\n\nOnce installed, enable Cat's Edition from the Add-ons tab.\n\nOpen General settings to choose which parts of the theme you want to use. All theme sections are enabled by default, but you can turn them off individually.\n\nDisabling the add-on restores the default FollowTheLyrics appearance.",
+      "tags": [
+        "theme",
+        "ui",
+        "customization",
+        "purple",
+        "appearance",
+        "sidebar",
+        "style",
+        "midnight-violet"
+      ],
+      "author": "ValleryJS",
+      "sha256": "a4b7b8f4c5756c032ec975dc287b8c5be0143aefac82d3df19d97e3f74575afb"
     }
   ]
 }
