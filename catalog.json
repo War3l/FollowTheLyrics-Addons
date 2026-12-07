@@ -91,6 +91,24 @@
       "images": [
         "https://war3l.github.io/FollowTheLyrics-Addons/img/media-controls.png"
       ]
+    },
+    {
+      "id": "multi-monitor",
+      "name": "Multi-Monitor",
+      "version": "1.1.0",
+      "type": "ftl",
+      "description": "Select exactly which monitors display your lyrics using an interactive visual screen picker.\n\nMulti-Monitor detects your connected displays and shows their actual layout, allowing you to select one, multiple, or all monitors with a simple click. Your selection is saved, and the original screen picker is restored when the add-on is disabled.",
+      "download_url": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/Multi-monitor-1.1.0/multi-monitor-1.1.0.zip",
+      "image": "https://github.com/ValleryJS/FollowTheLyrics-Addons/blob/main/addons/multi-monitor/thumbnail.png",
+      "tags": [
+        "monitor",
+        "display",
+        "lyrics",
+        "multi-monitor",
+        "overlay"
+      ],
+      "author": "ValleryJS",
+      "sha256": "973c4cf6426f1f8ae930b193d6a8896d9799b60af1d389ce766141f5dc35c001"
     }
   ]
 }
