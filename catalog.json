@@ -132,6 +132,27 @@
       ],
       "author": "ValleryJS",
       "sha256": "a4b7b8f4c5756c032ec975dc287b8c5be0143aefac82d3df19d97e3f74575afb"
+    },
+    {
+      "id": "lyric-styling",
+      "name": "Lyric Styling",
+      "version": "2.0.0",
+      "type": "ftl",
+      "description": "Customize your lyrics with custom colours, glow controls and text depth effects.\n\nLyric Styling gives you more control over how your lyrics look in FollowTheLyrics without changing the rest of the interface.\n\n**Features:**\n- **Custom lyric colours:** Choose any colour using the built-in colour picker.\n- **Glow control:** Disable the default lyric glow for a cleaner appearance.\n- **Text depth:** Add a subtle depth effect to your lyrics.\n- **Adjustable depth:** Configure the strength of the text depth effect.\n- **Native integration:** All options appear directly inside the existing Style settings, without adding separate tabs.\n\nSettings are saved automatically and can be changed whenever you like.\n\nRequires a FollowTheLyrics version supporting the extended add-on settings API.",
+      "download_url": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip",
+      "image": "https://raw.githubusercontent.com/ValleryJS/FollowTheLyrics-Addons/refs/heads/main/addons/lyric-styling/thumbnail.png",
+      "tags": [
+        "lyrics",
+        "styling",
+        "customization",
+        "colors",
+        "glow",
+        "effects",
+        "appearance",
+        "text"
+      ],
+      "author": "ValleryJS",
+      "sha256": "a1a3bc9e94bc9d2fd87543edf5ceef01b74cab952536bba81a57f2fb0d1df3f7"
     }
   ]
 }
