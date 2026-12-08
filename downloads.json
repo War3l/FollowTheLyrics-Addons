@@ -1,10 +1,11 @@
 {
   "downloads": {
     "cats-edition": 3,
-    "cyberpunk-2077": 5,
+    "cyberpunk-2077": 6,
     "discord-presence": 8,
     "equalizer": 3,
-    "media-controls": 4,
+    "lyric-styling": 3,
+    "media-controls": 5,
     "multi-monitor": 4
   },
   "assets": {
@@ -16,9 +17,13 @@
       "id": "cats-edition",
       "count": 3
     },
+    "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip": {
+      "id": "lyric-styling",
+      "count": 3
+    },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
-      "count": 5
+      "count": 6
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip": {
       "id": "discord-presence",
@@ -38,7 +43,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/media-controls-1.0.0/media-controls-1.0.0.zip": {
       "id": "media-controls",
-      "count": 4
+      "count": 5
     }
   }
 }
