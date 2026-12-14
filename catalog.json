@@ -153,6 +153,23 @@
       ],
       "author": "ValleryJS",
       "sha256": "a1a3bc9e94bc9d2fd87543edf5ceef01b74cab952536bba81a57f2fb0d1df3f7"
+    },
+    {
+      "id": "vice-city",
+      "name": "Vice City Theme",
+      "version": "1.1.0",
+      "type": "ftl",
+      "description": "Turns FollowTheLyrics into a stylish Vice-City themed application!",
+      "download_url": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/vice-city-v1.1.0/vice-city-1.1.0.zip",
+      "image": "https://raw.githubusercontent.com/ValleryJS/FollowTheLyrics-Addons/refs/heads/main/addons/vice-city/thumbnail.svg",
+      "tags": [
+        "theme",
+        "layout",
+        "ui",
+        "vicecity"
+      ],
+      "author": "ValleryJS",
+      "sha256": "5514fe1d9c0c6ba4119b0709203325a73d326d02c33709981c3118d726025720"
     }
   ]
 }
