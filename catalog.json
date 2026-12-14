@@ -170,6 +170,22 @@
       ],
       "author": "ValleryJS",
       "sha256": "5514fe1d9c0c6ba4119b0709203325a73d326d02c33709981c3118d726025720"
+    },
+    {
+      "id": "discord-track-status",
+      "name": "RPC+",
+      "version": "0.3.0",
+      "type": "ftl",
+      "description": "[requires Discord Rich Presence 1.1.5 Addon] Custom Discord member status, live lyrics, rotation, scrolling, links, artwork, presets and a live preview. Extends Discord Rich Presence 1.1.5; shares enabled status text with Discord.",
+      "download_url": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/discord-track-status-v0.3.0/discord-track-status-0.3.0.zip",
+      "image": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/discord-track-status-v0.3.0/thumbnail.png",
+      "tags": [
+        "discord",
+        "richpresence",
+        "extension"
+      ],
+      "author": "ValleryJS",
+      "sha256": "1ba47a99a2043e513a7088e4a0c6b1dd944dc177984b384814a59e775128b202"
     }
   ]
 }
