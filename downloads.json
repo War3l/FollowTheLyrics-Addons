@@ -1,29 +1,39 @@
 {
   "downloads": {
-    "cats-edition": 17,
-    "cyberpunk-2077": 58,
+    "cats-edition": 19,
+    "cyberpunk-2077": 62,
     "discord-presence": 22,
-    "equalizer": 15,
-    "lyric-styling": 36,
-    "media-controls": 20,
-    "multi-monitor": 16
+    "discord-track-status": 5,
+    "equalizer": 16,
+    "lyric-styling": 40,
+    "media-controls": 21,
+    "multi-monitor": 17,
+    "vice-city": 4
   },
   "assets": {
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/Multi-Monitor-1.1.1/multi-monitor-1.1.1.zip": {
       "id": "multi-monitor",
-      "count": 16
+      "count": 17
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/cats-edition-1.6.0/cats-edition-1.6.0.zip": {
       "id": "cats-edition",
-      "count": 17
+      "count": 19
+    },
+    "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/discord-track-status-v0.3.0/discord-track-status-0.3.0.zip": {
+      "id": "discord-track-status",
+      "count": 5
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip": {
       "id": "lyric-styling",
-      "count": 36
+      "count": 40
+    },
+    "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/vice-city-v1.1.0/vice-city-1.1.0.zip": {
+      "id": "vice-city",
+      "count": 4
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
-      "count": 58
+      "count": 62
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip": {
       "id": "discord-presence",
@@ -39,11 +49,11 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/equalizer-1.0.0/equalizer-1.0.0.zip": {
       "id": "equalizer",
-      "count": 15
+      "count": 16
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/media-controls-1.0.0/media-controls-1.0.0.zip": {
       "id": "media-controls",
-      "count": 20
+      "count": 21
     }
   }
 }
