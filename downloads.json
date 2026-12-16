@@ -1,14 +1,16 @@
 {
   "downloads": {
     "cats-edition": 19,
-    "cyberpunk-2077": 62,
-    "discord-presence": 22,
+    "cyberpunk-2077": 64,
+    "discord-presence": 23,
     "discord-track-status": 5,
     "equalizer": 16,
-    "lyric-styling": 40,
-    "media-controls": 21,
+    "ftl-rgb-sync": 5,
+    "lyric-styling": 42,
+    "media-controls": 23,
     "multi-monitor": 17,
-    "vice-city": 4
+    "music-history": 4,
+    "vice-city": 5
   },
   "assets": {
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/Multi-Monitor-1.1.1/multi-monitor-1.1.1.zip": {
@@ -23,17 +25,25 @@
       "id": "discord-track-status",
       "count": 5
     },
+    "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/ftl-rgb-sync-v0.3.0/ftl-rgb-sync-0.3.0.zip": {
+      "id": "ftl-rgb-sync",
+      "count": 5
+    },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip": {
       "id": "lyric-styling",
-      "count": 40
+      "count": 42
+    },
+    "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.1/music-history-1.1.1.zip": {
+      "id": "music-history",
+      "count": 4
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/vice-city-v1.1.0/vice-city-1.1.0.zip": {
       "id": "vice-city",
-      "count": 4
+      "count": 5
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
-      "count": 62
+      "count": 64
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip": {
       "id": "discord-presence",
@@ -45,7 +55,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.1.5/discord-presence-1.1.5.zip": {
       "id": "discord-presence",
-      "count": 20
+      "count": 21
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/equalizer-1.0.0/equalizer-1.0.0.zip": {
       "id": "equalizer",
@@ -53,7 +63,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/media-controls-1.0.0/media-controls-1.0.0.zip": {
       "id": "media-controls",
-      "count": 21
+      "count": 23
     }
   }
 }
