@@ -186,6 +186,23 @@
       ],
       "author": "ValleryJS",
       "sha256": "1ba47a99a2043e513a7088e4a0c6b1dd944dc177984b384814a59e775128b202"
+    },
+    {
+      "id": "ftl-rgb-sync",
+      "name": "FTL RGB Sync",
+      "version": "0.3.0",
+      "type": "ftl",
+      "description": "Nine music-synchronized lighting effects with Razer Chroma, Corsair iCUE, OpenRGB and experimental native GALLEON 100 SD support.",
+      "download_url": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/ftl-rgb-sync-v0.3.0/ftl-rgb-sync-0.3.0.zip",
+      "image": "https://raw.githubusercontent.com/ValleryJS/FollowTheLyrics-Addons/refs/heads/main/addons/ftl-rgb-sync/thumbnail.png",
+      "tags": [
+        "rgb",
+        "sync",
+        "chroma",
+        "music"
+      ],
+      "author": "ValleryJS",
+      "sha256": "fa17578fb1b13f62bcfea0bab1dd815dca1eb46951a692d405ea968858f32af1"
     }
   ]
 }
