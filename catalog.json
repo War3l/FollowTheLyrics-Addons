@@ -203,6 +203,27 @@
       ],
       "author": "ValleryJS",
       "sha256": "fa17578fb1b13f62bcfea0bab1dd815dca1eb46951a692d405ea968858f32af1"
+    },
+    {
+      "id": "music-history",
+      "name": "Music History",
+      "version": "1.1.0",
+      "type": "ftl",
+      "description": "Private listening history with a dedicated History tab, search, date filters, top songs and artists, listening statistics and configurable retention.",
+      "download_url": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.0/music-history-1.1.0.zip",
+      "image": "https://raw.githubusercontent.com/ValleryJS/FollowTheLyrics-Addons/refs/heads/main/addons/music-history/thumbnail.png",
+      "tags": [
+        "history",
+        "statistics",
+        "music",
+        "listening",
+        "tracking",
+        "analytics",
+        "privacy",
+        "local-storage"
+      ],
+      "author": "ValleryJS",
+      "sha256": "1102496a3282efb01c2747e1024af5faf73c75f8696a7214f5a43fcc12d115a4"
     }
   ]
 }
