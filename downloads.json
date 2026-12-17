@@ -1,7 +1,7 @@
 {
   "downloads": {
     "cats-edition": 19,
-    "cyberpunk-2077": 71,
+    "cyberpunk-2077": 75,
     "discord-presence": 24,
     "discord-track-status": 6,
     "equalizer": 17,
@@ -43,7 +43,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
-      "count": 71
+      "count": 75
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip": {
       "id": "discord-presence",
