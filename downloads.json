@@ -6,11 +6,11 @@
     "discord-track-status": 6,
     "equalizer": 17,
     "ftl-rgb-sync": 7,
-    "lyric-styling": 47,
+    "lyric-styling": 49,
     "media-controls": 25,
     "multi-monitor": 20,
     "music-history": 5,
-    "vice-city": 5
+    "vice-city": 6
   },
   "assets": {
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/Multi-Monitor-1.1.1/multi-monitor-1.1.1.zip": {
@@ -31,7 +31,7 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip": {
       "id": "lyric-styling",
-      "count": 47
+      "count": 49
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.1/music-history-1.1.1.zip": {
       "id": "music-history",
@@ -39,7 +39,7 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/vice-city-v1.1.0/vice-city-1.1.0.zip": {
       "id": "vice-city",
-      "count": 5
+      "count": 6
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
