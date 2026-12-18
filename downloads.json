@@ -1,21 +1,21 @@
 {
   "downloads": {
     "cats-edition": 19,
-    "cyberpunk-2077": 81,
+    "cyberpunk-2077": 83,
     "discord-presence": 24,
     "discord-track-status": 6,
     "equalizer": 18,
     "ftl-rgb-sync": 7,
     "lyric-styling": 50,
     "media-controls": 27,
-    "multi-monitor": 20,
-    "music-history": 5,
-    "vice-city": 6
+    "multi-monitor": 21,
+    "music-history": 6,
+    "vice-city": 7
   },
   "assets": {
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/Multi-Monitor-1.1.1/multi-monitor-1.1.1.zip": {
       "id": "multi-monitor",
-      "count": 20
+      "count": 21
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/cats-edition-1.6.0/cats-edition-1.6.0.zip": {
       "id": "cats-edition",
@@ -35,15 +35,15 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.1/music-history-1.1.1.zip": {
       "id": "music-history",
-      "count": 5
+      "count": 6
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/vice-city-v1.1.0/vice-city-1.1.0.zip": {
       "id": "vice-city",
-      "count": 6
+      "count": 7
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
-      "count": 81
+      "count": 83
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip": {
       "id": "discord-presence",
