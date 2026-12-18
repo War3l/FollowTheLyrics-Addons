@@ -4,10 +4,10 @@
     "cyberpunk-2077": 81,
     "discord-presence": 24,
     "discord-track-status": 6,
-    "equalizer": 17,
+    "equalizer": 18,
     "ftl-rgb-sync": 7,
-    "lyric-styling": 49,
-    "media-controls": 26,
+    "lyric-styling": 50,
+    "media-controls": 27,
     "multi-monitor": 20,
     "music-history": 5,
     "vice-city": 6
@@ -31,7 +31,7 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip": {
       "id": "lyric-styling",
-      "count": 49
+      "count": 50
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.1/music-history-1.1.1.zip": {
       "id": "music-history",
@@ -59,11 +59,11 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/equalizer-1.0.0/equalizer-1.0.0.zip": {
       "id": "equalizer",
-      "count": 17
+      "count": 18
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/media-controls-1.0.0/media-controls-1.0.0.zip": {
       "id": "media-controls",
-      "count": 26
+      "count": 27
     }
   }
 }
