@@ -1,25 +1,25 @@
 {
   "downloads": {
-    "cats-edition": 19,
-    "cyberpunk-2077": 83,
+    "cats-edition": 21,
+    "cyberpunk-2077": 86,
     "discord-presence": 24,
     "discord-track-status": 6,
     "equalizer": 18,
-    "ftl-rgb-sync": 7,
-    "lyric-styling": 50,
+    "ftl-rgb-sync": 9,
+    "lyric-styling": 52,
     "media-controls": 27,
-    "multi-monitor": 21,
-    "music-history": 6,
-    "vice-city": 7
+    "multi-monitor": 22,
+    "music-history": 8,
+    "vice-city": 8
   },
   "assets": {
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/Multi-Monitor-1.1.1/multi-monitor-1.1.1.zip": {
       "id": "multi-monitor",
-      "count": 21
+      "count": 22
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/cats-edition-1.6.0/cats-edition-1.6.0.zip": {
       "id": "cats-edition",
-      "count": 19
+      "count": 21
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/discord-track-status-v0.3.0/discord-track-status-0.3.0.zip": {
       "id": "discord-track-status",
@@ -27,23 +27,23 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/ftl-rgb-sync-v0.3.0/ftl-rgb-sync-0.3.0.zip": {
       "id": "ftl-rgb-sync",
-      "count": 7
+      "count": 9
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip": {
       "id": "lyric-styling",
-      "count": 50
+      "count": 52
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.1/music-history-1.1.1.zip": {
       "id": "music-history",
-      "count": 6
+      "count": 8
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/vice-city-v1.1.0/vice-city-1.1.0.zip": {
       "id": "vice-city",
-      "count": 7
+      "count": 8
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
-      "count": 83
+      "count": 86
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip": {
       "id": "discord-presence",
