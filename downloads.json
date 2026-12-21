@@ -1,13 +1,13 @@
 {
   "downloads": {
     "cats-edition": 26,
-    "cyberpunk-2077": 101,
-    "discord-presence": 28,
-    "discord-track-status": 7,
+    "cyberpunk-2077": 108,
+    "discord-presence": 30,
+    "discord-track-status": 9,
     "equalizer": 19,
-    "ftl-rgb-sync": 14,
-    "lyric-styling": 68,
-    "media-controls": 33,
+    "ftl-rgb-sync": 15,
+    "lyric-styling": 72,
+    "media-controls": 34,
     "multi-monitor": 23,
     "music-history": 9,
     "vice-city": 10
@@ -23,15 +23,15 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/discord-track-status-v0.3.0/discord-track-status-0.3.0.zip": {
       "id": "discord-track-status",
-      "count": 7
+      "count": 9
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/ftl-rgb-sync-v0.3.0/ftl-rgb-sync-0.3.0.zip": {
       "id": "ftl-rgb-sync",
-      "count": 14
+      "count": 15
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip": {
       "id": "lyric-styling",
-      "count": 68
+      "count": 72
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.1/music-history-1.1.1.zip": {
       "id": "music-history",
@@ -43,7 +43,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
-      "count": 101
+      "count": 108
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip": {
       "id": "discord-presence",
@@ -55,7 +55,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.1.5/discord-presence-1.1.5.zip": {
       "id": "discord-presence",
-      "count": 26
+      "count": 28
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/equalizer-1.0.0/equalizer-1.0.0.zip": {
       "id": "equalizer",
@@ -63,7 +63,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/media-controls-1.0.0/media-controls-1.0.0.zip": {
       "id": "media-controls",
-      "count": 33
+      "count": 34
     }
   }
 }
