@@ -228,11 +228,11 @@
     },
     {
       "id": "obs-integration",
-      "name": "OBS Intergration",
-      "version": "1.1.0",
+      "name": "OBS Integration",
+      "version": "1.2.0",
       "type": "ftl",
-      "description": "Allows Lyrics to show on an OBS Browser Source.",
-      "download_url": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/obs-integration-v1.1.0/obs-integration-1.1.0.zip",
+      "description": "Allows Lyrics to show on an OBS Browser Source",
+      "download_url": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/obs-integration-v1.2.0/obs-integration-1.2.0.zip",
       "image": "https://raw.githubusercontent.com/ValleryJS/FollowTheLyrics-Addons/main/addons/obs-integration/thumbnail.png",
       "instructions": "After installation and inclusion of the Live Browser Source, be sure to turn off FTL's own Lyric Render.",
       "tags": [
@@ -244,7 +244,7 @@
         "karaoke"
       ],
       "author": "ValleryJS",
-      "sha256": "06687e462cfc8b4c7a51d7f14eb43aef4e730ec4553e31f825451540f1f68384"
+      "sha256": "09a1a13d641e09e37fa22cdf02dcc6659f774c6d9a99c2f378da73270ab758b0"
     }
   ]
 }
