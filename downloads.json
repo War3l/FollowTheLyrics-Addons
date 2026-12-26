@@ -1,14 +1,14 @@
 {
   "downloads": {
     "cats-edition": 35,
-    "cyberpunk-2077": 135,
+    "cyberpunk-2077": 138,
     "discord-presence": 41,
     "discord-track-status": 15,
     "equalizer": 21,
-    "ftl-rgb-sync": 27,
-    "lyric-styling": 96,
-    "media-controls": 49,
-    "multi-monitor": 29,
+    "ftl-rgb-sync": 28,
+    "lyric-styling": 98,
+    "media-controls": 51,
+    "multi-monitor": 30,
     "music-history": 15,
     "obs-integration": 14,
     "vice-city": 11
@@ -16,7 +16,7 @@
   "assets": {
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/Multi-Monitor-1.1.1/multi-monitor-1.1.1.zip": {
       "id": "multi-monitor",
-      "count": 29
+      "count": 30
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/cats-edition-1.6.0/cats-edition-1.6.0.zip": {
       "id": "cats-edition",
@@ -28,11 +28,11 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/ftl-rgb-sync-v0.3.0/ftl-rgb-sync-0.3.0.zip": {
       "id": "ftl-rgb-sync",
-      "count": 27
+      "count": 28
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip": {
       "id": "lyric-styling",
-      "count": 96
+      "count": 98
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.1/music-history-1.1.1.zip": {
       "id": "music-history",
@@ -48,7 +48,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
-      "count": 135
+      "count": 138
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip": {
       "id": "discord-presence",
@@ -68,7 +68,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/media-controls-1.0.0/media-controls-1.0.0.zip": {
       "id": "media-controls",
-      "count": 49
+      "count": 51
     }
   }
 }
