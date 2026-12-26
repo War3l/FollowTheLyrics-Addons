@@ -3,12 +3,12 @@
     "cats-edition": 35,
     "cyberpunk-2077": 135,
     "discord-presence": 41,
-    "discord-track-status": 14,
+    "discord-track-status": 15,
     "equalizer": 21,
     "ftl-rgb-sync": 27,
-    "lyric-styling": 94,
-    "media-controls": 48,
-    "multi-monitor": 28,
+    "lyric-styling": 96,
+    "media-controls": 49,
+    "multi-monitor": 29,
     "music-history": 15,
     "obs-integration": 14,
     "vice-city": 11
@@ -16,7 +16,7 @@
   "assets": {
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/Multi-Monitor-1.1.1/multi-monitor-1.1.1.zip": {
       "id": "multi-monitor",
-      "count": 28
+      "count": 29
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/cats-edition-1.6.0/cats-edition-1.6.0.zip": {
       "id": "cats-edition",
@@ -24,7 +24,7 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/discord-track-status-v0.3.0/discord-track-status-0.3.0.zip": {
       "id": "discord-track-status",
-      "count": 14
+      "count": 15
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/ftl-rgb-sync-v0.3.0/ftl-rgb-sync-0.3.0.zip": {
       "id": "ftl-rgb-sync",
@@ -32,7 +32,7 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip": {
       "id": "lyric-styling",
-      "count": 94
+      "count": 96
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.1/music-history-1.1.1.zip": {
       "id": "music-history",
@@ -68,7 +68,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/media-controls-1.0.0/media-controls-1.0.0.zip": {
       "id": "media-controls",
-      "count": 48
+      "count": 49
     }
   }
 }
