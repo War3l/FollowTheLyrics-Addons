@@ -9,7 +9,7 @@
     "lyric-styling": 98,
     "media-controls": 51,
     "multi-monitor": 30,
-    "music-history": 15,
+    "music-history": 17,
     "obs-integration": 14,
     "vice-city": 11
   },
@@ -36,7 +36,7 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.1/music-history-1.1.1.zip": {
       "id": "music-history",
-      "count": 15
+      "count": 17
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/obs-integration-v1.2.0/obs-integration-1.2.0.zip": {
       "id": "obs-integration",
