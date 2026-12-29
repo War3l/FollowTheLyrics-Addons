@@ -229,11 +229,12 @@
     {
       "id": "obs-integration",
       "name": "OBS Integration",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "type": "ftl",
-      "description": "Display synchronized lyrics in OBS Studio with independent display settings, including native support for Original, Block and Paper cutout lyric styles.",
-      "download_url": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/obs-integration-v1.3.0/obs-integration-1.3.0.zip",
+      "description": "Display synchronized lyrics in OBS Studio without showing them on your gameplay screen. Features an independent, native FTL-style settings interface with animated selection cards, all Edit templates, positioning and customization options.",
+      "download_url": "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/obs-integration-v1.4.0/obs-integration-1.4.0.zip",
       "image": "https://raw.githubusercontent.com/ValleryJS/FollowTheLyrics-Addons/main/addons/obs-integration/thumbnail.png",
+      "instructions": "Enable the addon and open the OBS tab. Select your preferred lyric style, customize its appearance and copy the Browser Source URL into OBS Studio.\n\nFully compatible with FTL 2.3.1. Existing OBS settings and Browser Source URLs are preserved when updating.",
       "tags": [
         "obs",
         "streaming",
@@ -243,7 +244,7 @@
         "karaoke"
       ],
       "author": "ValleryJS",
-      "sha256": "fe05f031b0ebf5fd96f329e36309bd6503423c9bd68b6ea2fdfc698ee33da868"
+      "sha256": "b3ad55e18d58f724652ed66bd7e3133df8a0376547e8030a904ddbca18707f5d"
     }
   ]
 }
