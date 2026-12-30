@@ -1,16 +1,16 @@
 {
   "downloads": {
     "cats-edition": 38,
-    "cyberpunk-2077": 158,
+    "cyberpunk-2077": 159,
     "discord-presence": 45,
     "discord-track-status": 19,
     "equalizer": 26,
-    "ftl-rgb-sync": 32,
-    "lyric-styling": 110,
-    "media-controls": 56,
+    "ftl-rgb-sync": 33,
+    "lyric-styling": 114,
+    "media-controls": 57,
     "multi-monitor": 32,
     "music-history": 18,
-    "obs-integration": 22,
+    "obs-integration": 23,
     "vice-city": 13
   },
   "assets": {
@@ -28,11 +28,11 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/ftl-rgb-sync-v0.3.0/ftl-rgb-sync-0.3.0.zip": {
       "id": "ftl-rgb-sync",
-      "count": 32
+      "count": 33
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip": {
       "id": "lyric-styling",
-      "count": 110
+      "count": 114
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.1/music-history-1.1.1.zip": {
       "id": "music-history",
@@ -44,7 +44,7 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/obs-integration-v1.4.0/obs-integration-1.4.0.zip": {
       "id": "obs-integration",
-      "count": 5
+      "count": 6
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/vice-city-v1.1.0/vice-city-1.1.0.zip": {
       "id": "vice-city",
@@ -52,7 +52,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
-      "count": 158
+      "count": 159
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip": {
       "id": "discord-presence",
@@ -72,7 +72,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/media-controls-1.0.0/media-controls-1.0.0.zip": {
       "id": "media-controls",
-      "count": 56
+      "count": 57
     }
   }
 }
