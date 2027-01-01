@@ -1,22 +1,22 @@
 {
   "downloads": {
     "cats-edition": 40,
-    "cyberpunk-2077": 167,
-    "discord-presence": 50,
-    "discord-track-status": 25,
+    "cyberpunk-2077": 168,
+    "discord-presence": 51,
+    "discord-track-status": 26,
     "equalizer": 33,
-    "ftl-rgb-sync": 38,
-    "lyric-styling": 125,
-    "media-controls": 69,
-    "multi-monitor": 35,
+    "ftl-rgb-sync": 39,
+    "lyric-styling": 127,
+    "media-controls": 70,
+    "multi-monitor": 37,
     "music-history": 22,
-    "obs-integration": 25,
+    "obs-integration": 26,
     "vice-city": 19
   },
   "assets": {
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/Multi-Monitor-1.1.1/multi-monitor-1.1.1.zip": {
       "id": "multi-monitor",
-      "count": 35
+      "count": 37
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/cats-edition-1.6.0/cats-edition-1.6.0.zip": {
       "id": "cats-edition",
@@ -24,15 +24,15 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/discord-track-status-v0.3.0/discord-track-status-0.3.0.zip": {
       "id": "discord-track-status",
-      "count": 25
+      "count": 26
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/ftl-rgb-sync-v0.3.0/ftl-rgb-sync-0.3.0.zip": {
       "id": "ftl-rgb-sync",
-      "count": 38
+      "count": 39
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/lyric-styling-2.0.0/lyric-styling-2.0.0.zip": {
       "id": "lyric-styling",
-      "count": 125
+      "count": 127
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/music-history-v1.1.1/music-history-1.1.1.zip": {
       "id": "music-history",
@@ -44,7 +44,7 @@
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/obs-integration-v1.4.0/obs-integration-1.4.0.zip": {
       "id": "obs-integration",
-      "count": 8
+      "count": 9
     },
     "https://github.com/ValleryJS/FollowTheLyrics-Addons/releases/download/vice-city-v1.1.0/vice-city-1.1.0.zip": {
       "id": "vice-city",
@@ -52,7 +52,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/cyberpunk-2077-1.0.0/cyberpunk-2077-1.0.0.zip": {
       "id": "cyberpunk-2077",
-      "count": 167
+      "count": 168
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.0.0/discord-presence-1.0.0.zip": {
       "id": "discord-presence",
@@ -64,7 +64,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/discord-presence-1.1.5/discord-presence-1.1.5.zip": {
       "id": "discord-presence",
-      "count": 48
+      "count": 49
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/equalizer-1.0.0/equalizer-1.0.0.zip": {
       "id": "equalizer",
@@ -72,7 +72,7 @@
     },
     "https://github.com/War3l/FollowTheLyrics-Addons/releases/download/media-controls-1.0.0/media-controls-1.0.0.zip": {
       "id": "media-controls",
-      "count": 69
+      "count": 70
     }
   }
 }
